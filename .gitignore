@@ -1,0 +1,14 @@
+# 数据文件（运行时自动生成）
+history/
+
+# Python
+__pycache__/
+*.pyc
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
